@@ -10,7 +10,17 @@
   <meta property="og:description" content="日々の生活に、技術で「ゆとり」を紡ぐ。実務起点のSaaSを開発し、主力プロダクト「撮るだけ経理」のβ版ユーザーを募集しています。" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://tumugi-capital.github.io/homepage/" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:site_name" content="紬キャピタル合同会社" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:image" content="https://tumugi-capital.github.io/homepage/assets/ogp.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="紬キャピタル合同会社 — 日々の生活に、技術でゆとりを紡ぐ。" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="紬キャピタル合同会社 | Tsumugi Capital LLC" />
+  <meta name="twitter:description" content="日々の生活に、技術で「ゆとり」を紡ぐ。実務起点のSaaSを開発し、主力プロダクト「撮るだけ経理」のβ版ユーザーを募集しています。" />
+  <meta name="twitter:image" content="https://tumugi-capital.github.io/homepage/assets/ogp.png" />
+  <meta name="twitter:image:alt" content="紬キャピタル合同会社 — 日々の生活に、技術でゆとりを紡ぐ。" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -365,6 +375,30 @@
     .visual-ai { background: var(--ai-pale); }
     .visual-akane { background: var(--akane-pale); }
     .visual-kincha { background: var(--kincha-pale); }
+
+    /* ---- 実機スクリーンショットを載せる場合 ---- */
+    .product-visual.has-shot {
+      display: grid;
+      place-items: end center;
+      padding: 26px 20px 0;
+      background-image: radial-gradient(120% 88% at 50% 0%, rgba(255,255,255,.78), rgba(255,255,255,0) 72%);
+    }
+    .product-visual.has-shot .shot-fallback { display: none; }
+    .shot-frame {
+      width: min(196px, 60%);
+      aspect-ratio: 9 / 15;
+      max-height: 250px;
+      margin: 0;
+      overflow: hidden;
+      border: 6px solid #23252d;
+      border-bottom: none;
+      border-radius: 26px 26px 4px 4px;
+      background: #fff;
+      box-shadow: 0 20px 44px rgba(35, 37, 45, .2);
+      transition: transform .45s ease;
+    }
+    .shot-frame img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+    .product:hover .shot-frame { transform: translateY(-5px); }
 
     .product h3 { margin-top: 26px; font-family: var(--serif); font-size: 23px; font-weight: 600; letter-spacing: .05em; line-height: 1.5; }
     .product .en-sub { margin-top: 10px; font-size: 10px; color: var(--mute); letter-spacing: .2em; }
@@ -751,8 +785,13 @@
               <span class="product-num">02</span>
               <span class="product-tag tag-akane">Experimental</span>
             </div>
-            <div class="product-visual visual-akane">
-              <svg viewBox="0 0 320 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="確定した払戻結果を動画でLINEに速報するイメージ">
+            <div class="product-visual visual-akane has-shot">
+              <!-- assets/keiba.png を置くと実機画面を表示。ファイルが無い場合は下のイラストに自動で戻ります -->
+              <figure class="shot-frame">
+                <img src="assets/keiba.png" alt="中央競馬 払戻動画速報がLINEに届いた画面" loading="lazy"
+                     onerror="this.closest('.product-visual').classList.remove('has-shot'); this.parentElement.remove();" />
+              </figure>
+              <svg class="shot-fallback" viewBox="0 0 320 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="確定した払戻結果を動画でLINEに速報するイメージ">
                 <!-- 動画プレーヤー -->
                 <rect x="18" y="20" width="192" height="122" rx="13" fill="#fdfcf8" stroke="#eedcd4"/>
                 <rect x="28" y="30" width="172" height="82" rx="8" fill="#f6e4dc"/>
@@ -798,8 +837,13 @@
               <span class="product-num">03</span>
               <span class="product-tag tag-kincha">Experimental</span>
             </div>
-            <div class="product-visual visual-kincha">
-              <svg viewBox="0 0 320 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="大量のニュースをAIが選別して必要な情報だけ届けるイメージ">
+            <div class="product-visual visual-kincha has-shot">
+              <!-- assets/ai-news.png を置くと実機画面を表示。ファイルが無い場合は下のイラストに自動で戻ります -->
+              <figure class="shot-frame">
+                <img src="assets/ai-news.png" alt="AIデイリーニュースがLINEに届いた画面" loading="lazy"
+                     onerror="this.closest('.product-visual').classList.remove('has-shot'); this.parentElement.remove();" />
+              </figure>
+              <svg class="shot-fallback" viewBox="0 0 320 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="大量のニュースをAIが選別して必要な情報だけ届けるイメージ">
                 <!-- 大量の記事(上段・薄く) -->
                 <g opacity=".6">
                   <g transform="rotate(-4 66 40)">
