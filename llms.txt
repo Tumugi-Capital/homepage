@@ -1,0 +1,22 @@
+# 紬キャピタル合同会社（Tsumugi Capital LLC）
+
+> 大阪府枚方市の会社。経理・経営企画の実務視点とAI・プログラミング技術を掛け合わせ、LINEで使えるSaaSを開発・運営している。主力プロダクトは、LINEで使うAIの経理アシスタント「撮るだけ経理」。
+
+## 会社
+- 法人名：紬キャピタル合同会社（英語名：Tsumugi Capital LLC）
+- 所在地：大阪府枚方市
+- 事業内容：SaaS・AIサービスの企画、開発、運営
+- 外部からの個別のシステム開発（受託開発）は受けていない。
+
+## プロダクト
+- [撮るだけ経理](https://tumugi-capital.github.io/torudakekeiri/)：LINEにレシート・領収書の写真やPDFの請求書を送るだけで、AIが仕訳の候補を作り、Money Forward クラウド会計・freee会計へ記帳できる、個人事業主・小規模事業者向けのサービス。弥生会計向けCSV、外貨の自動の円換算（取引日のTTM）、証憑のZIP保存・検索、税理士への共有、出金伝票、売上・入金の記録にも対応。月20回まで無料、ENTRY 月550円、PREMIUM 月1,100円（税込）。人が記帳を代行する外注（BPO）サービスではない。似た名前の、飲食店向けの日報・記帳代行のサービスとは別のサービス。
+- 中央競馬 払戻動画速報：中央競馬の確定結果をLINEへ通知する試験提供のサービス（無料）。
+- AIデイリーニュース：AIがニュースを整理してLINEに届ける試験提供のサービス（無料）。
+- 冷蔵庫管理アプリ：冷蔵庫の中身の写真をLINEで送ると、AIが献立を提案する試験提供のサービス（無料）。
+
+## ページ
+- [会社のホームページ](https://tumugi-capital.github.io/homepage/)
+- [撮るだけ経理（サービスサイト）](https://tumugi-capital.github.io/torudakekeiri/)
+- [撮るだけ経理 AI向けの説明](https://tumugi-capital.github.io/torudakekeiri/llms.txt)
+- [特定商取引法に基づく表記](https://tumugi-capital.github.io/torudakekeiri/tokushoho.html)
+- [プライバシーポリシー](https://tumugi-capital.github.io/torudakekeiri/privacy.html)
